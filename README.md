@@ -5,11 +5,11 @@ I'm shadow3, a simple cs student from China.
 ## ✍️ Recent Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [CPCS: 帧适应调频本质上是白盒的](<https://shadow3aaa.github.io/blog/cpcs-final/>)
 - [记一次 Claude 订阅](<https://shadow3aaa.github.io/blog/how-do-i-get-claude/>)
 - [SCOPE: Semantic Code Operation & Propagation Engine](<https://shadow3aaa.github.io/blog/semantic-code-engine/>)
 - [DaatLocus: 一个真正拥有经验的 Agent Runtime](<https://shadow3aaa.github.io/blog/daat-locus-agent-runtime/>)
 - [Critical-Path Control System](<https://shadow3aaa.github.io/blog/critical-path-control-system/>)
-- [新的 remember 特性](<https://shadow3aaa.github.io/blog/new-remember-feature/>)
 <!-- BLOG-POST-LIST:END -->
 
 ![GitHub stats](https://raw.githubusercontent.com/shadow3aaa/shadow3aaa/readme-stats/github-stats.svg)
